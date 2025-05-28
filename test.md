@@ -1,1 +1,0 @@
-![](Group6_QuanLyBenhVien/img/Screenshot (154).png)
